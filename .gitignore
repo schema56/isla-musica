@@ -1,0 +1,6 @@
+target/
+*.exe
+*.pdb
+spotify.dat
+isla.cfg
+*.log
